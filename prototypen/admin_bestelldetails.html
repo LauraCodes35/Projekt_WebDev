@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MyShop – Bestelldetails</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col font-sans">
+
+<header class="bg-white shadow">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex justify-end">
+    <button class="text-gray-600 hover:text-gray-800 transition text-lg">
+      Logout
+    </button>
+  </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+  <!-- Titel -->
+  <h1 class="text-3xl font-bold mb-10 text-center">
+    Bestellung #–
+  </h1>
+
+  <!-- BESTELLKOPF -->
+  <section class="bg-white shadow rounded-lg p-6 mb-10">
+    <h2 class="text-xl font-semibold mb-4">Bestellübersicht</h2>
+
+    <div class="space-y-2 text-gray-700 text-sm">
+      <p><span class="font-medium">Bestellung vom:</span> –</p>
+      <p><span class="font-medium">Kunde:</span> – (–)</p>
+    </div>
+  </section>
+
+  <!-- ADRESSEN -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+
+    <section class="bg-white shadow rounded-lg p-6">
+      <h2 class="text-xl font-semibold mb-4">Lieferadresse</h2>
+      <p class="text-sm text-gray-700 whitespace-pre-line">–</p>
+    </section>
+
+    <section class="bg-white shadow rounded-lg p-6">
+      <h2 class="text-xl font-semibold mb-4">Rechnungsadresse</h2>
+      <p class="text-sm text-gray-700 whitespace-pre-line">–</p>
+    </section>
+
+  </div>
+
+  <!-- BESTELLPOSITIONEN -->
+  <section class="bg-white shadow rounded-lg p-6 mb-10">
+    <h2 class="text-xl font-semibold mb-4">Bestellpositionen</h2>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-left">
+
+        <thead class="bg-gray-100 text-gray-700">
+          <tr>
+            <th class="py-3 px-4">Produkt</th>
+            <th class="py-3 px-4">Menge</th>
+            <th class="py-3 px-4">Preis</th>
+            <th class="py-3 px-4">Summe</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="border-t">
+            <td class="py-3 px-4 text-gray-500" colspan="4">
+              Keine Positionen gefunden.
+            </td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </section>
+
+  <!-- SUMMEN -->
+  <section class="bg-white shadow rounded-lg p-6 mb-10">
+    <h2 class="text-xl font-semibold mb-4">Gesamt</h2>
+
+    <div class="text-sm text-gray-700 space-y-2">
+      <p><span class="font-medium">Zwischensumme:</span> –</p>
+      <p><span class="font-medium">Versand:</span> –</p>
+      <p class="text-lg font-semibold mt-3">
+        <span>Gesamtbetrag:</span> –
+      </p>
+    </div>
+  </section>
+
+  <!-- STATUS ÄNDERN -->
+  <section id="status" class="bg-white shadow rounded-lg p-6 mb-12">
+    <h2 class="text-xl font-semibold mb-6">Bestellstatus bearbeiten</h2>
+
+    <form action="#" method="post" class="space-y-4">
+      <label for="bestellstatus" class="block font-medium">Status auswählen:</label>
+
+      <select id="bestellstatus" name="bestellstatus" class="w-full border rounded px-3 py-2 text-sm" required>
+        <option value="open">offen</option>
+        <option value="paid">bezahlt</option>
+        <option value="shipped">versendet</option>
+        <option value="returned">retour</option>
+        <option value="cancelled">storniert</option>
+      </select>
+
+      <button type="submit" class="bg-gray-800 text-white px-5 py-2 rounded hover:bg-gray-700 transition">
+        Speichern
+      </button>
+    </form>
+  </section>
+
+  <!-- ZURÜCK -->
+  <div class="text-right">
+    <a href="#" class="px-5 py-2 border rounded hover:bg-gray-100 transition">
+      Zurück zur Übersicht
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
